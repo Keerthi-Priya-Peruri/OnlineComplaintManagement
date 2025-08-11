@@ -1,0 +1,3 @@
+com/municipal/gateway/security/GatewayJwtAuthFilter.class
+com/municipal/gateway/ApiGatewayApplication.class
+com/municipal/gateway/security/SecurityConfig.class

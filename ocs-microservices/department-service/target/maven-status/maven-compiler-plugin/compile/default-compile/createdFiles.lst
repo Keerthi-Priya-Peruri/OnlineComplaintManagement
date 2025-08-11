@@ -1,0 +1,6 @@
+com/municipal/departmentservice/DepartmentServiceApplication.class
+com/municipal/departmentservice/security/SecurityConfig.class
+com/municipal/departmentservice/repository/DepartmentRepository.class
+com/municipal/departmentservice/security/JwtAuthenticationFilter.class
+com/municipal/departmentservice/model/Department.class
+com/municipal/departmentservice/web/DepartmentController.class

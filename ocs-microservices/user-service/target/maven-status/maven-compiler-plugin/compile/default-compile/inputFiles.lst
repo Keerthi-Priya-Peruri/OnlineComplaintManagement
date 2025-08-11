@@ -1,0 +1,9 @@
+/workspace/ocs-microservices/user-service/src/main/java/com/municipal/userservice/UserServiceApplication.java
+/workspace/ocs-microservices/user-service/src/main/java/com/municipal/userservice/model/Role.java
+/workspace/ocs-microservices/user-service/src/main/java/com/municipal/userservice/service/UserService.java
+/workspace/ocs-microservices/user-service/src/main/java/com/municipal/userservice/model/User.java
+/workspace/ocs-microservices/user-service/src/main/java/com/municipal/userservice/security/JwtService.java
+/workspace/ocs-microservices/user-service/src/main/java/com/municipal/userservice/web/AuthController.java
+/workspace/ocs-microservices/user-service/src/main/java/com/municipal/userservice/repository/UserRepository.java
+/workspace/ocs-microservices/user-service/src/main/java/com/municipal/userservice/web/UserController.java
+/workspace/ocs-microservices/user-service/src/main/java/com/municipal/userservice/security/SecurityConfig.java

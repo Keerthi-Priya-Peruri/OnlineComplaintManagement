@@ -1,0 +1,6 @@
+/workspace/ocs-microservices/notification-service/src/main/java/com/municipal/notificationservice/integration/FeignAuthConfig.java
+/workspace/ocs-microservices/notification-service/src/main/java/com/municipal/notificationservice/NotificationServiceApplication.java
+/workspace/ocs-microservices/notification-service/src/main/java/com/municipal/notificationservice/messaging/NotificationListener.java
+/workspace/ocs-microservices/notification-service/src/main/java/com/municipal/notificationservice/security/JwtAuthenticationFilter.java
+/workspace/ocs-microservices/notification-service/src/main/java/com/municipal/notificationservice/security/SecurityConfig.java
+/workspace/ocs-microservices/notification-service/src/main/java/com/municipal/notificationservice/integration/UserClient.java

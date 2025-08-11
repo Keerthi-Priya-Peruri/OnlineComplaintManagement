@@ -1,0 +1,12 @@
+/workspace/ocs-microservices/complaint-service/src/main/java/com/municipal/complaintservice/integration/FeignAuthConfig.java
+/workspace/ocs-microservices/complaint-service/src/main/java/com/municipal/complaintservice/security/SecurityConfig.java
+/workspace/ocs-microservices/complaint-service/src/main/java/com/municipal/complaintservice/web/ComplaintController.java
+/workspace/ocs-microservices/complaint-service/src/main/java/com/municipal/complaintservice/integration/DepartmentClient.java
+/workspace/ocs-microservices/complaint-service/src/main/java/com/municipal/complaintservice/model/ComplaintStatus.java
+/workspace/ocs-microservices/complaint-service/src/main/java/com/municipal/complaintservice/repository/ComplaintRepository.java
+/workspace/ocs-microservices/complaint-service/src/main/java/com/municipal/complaintservice/model/Complaint.java
+/workspace/ocs-microservices/complaint-service/src/main/java/com/municipal/complaintservice/service/ComplaintService.java
+/workspace/ocs-microservices/complaint-service/src/main/java/com/municipal/complaintservice/messaging/ComplaintStatusChangedEvent.java
+/workspace/ocs-microservices/complaint-service/src/main/java/com/municipal/complaintservice/ComplaintServiceApplication.java
+/workspace/ocs-microservices/complaint-service/src/main/java/com/municipal/complaintservice/integration/UserClient.java
+/workspace/ocs-microservices/complaint-service/src/main/java/com/municipal/complaintservice/security/JwtAuthenticationFilter.java

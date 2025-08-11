@@ -1,0 +1,3 @@
+/workspace/ocs-microservices/api-gateway/src/main/java/com/municipal/gateway/security/GatewayJwtAuthFilter.java
+/workspace/ocs-microservices/api-gateway/src/main/java/com/municipal/gateway/security/SecurityConfig.java
+/workspace/ocs-microservices/api-gateway/src/main/java/com/municipal/gateway/ApiGatewayApplication.java

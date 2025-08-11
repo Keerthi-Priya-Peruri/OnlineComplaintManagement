@@ -1,0 +1,16 @@
+version: '3.8'
+services:
+  mysql:
+    image: mysql:8.4
+    container_name: ocs-mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: secret
+    ports:
+      - "3306:3306"
+    command: ["--default-authentication-plugin=mysql_native_password"]
+  rabbitmq:
+    image: rabbitmq:3-management
+    container_name: ocs-rabbitmq
+    ports:
+      - "5672:5672"
+      - "15672:15672"

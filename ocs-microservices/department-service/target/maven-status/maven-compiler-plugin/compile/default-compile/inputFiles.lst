@@ -1,0 +1,6 @@
+/workspace/ocs-microservices/department-service/src/main/java/com/municipal/departmentservice/repository/DepartmentRepository.java
+/workspace/ocs-microservices/department-service/src/main/java/com/municipal/departmentservice/security/JwtAuthenticationFilter.java
+/workspace/ocs-microservices/department-service/src/main/java/com/municipal/departmentservice/web/DepartmentController.java
+/workspace/ocs-microservices/department-service/src/main/java/com/municipal/departmentservice/DepartmentServiceApplication.java
+/workspace/ocs-microservices/department-service/src/main/java/com/municipal/departmentservice/security/SecurityConfig.java
+/workspace/ocs-microservices/department-service/src/main/java/com/municipal/departmentservice/model/Department.java
