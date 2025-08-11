@@ -1,0 +1,7 @@
+com/municipal/notificationservice/NotificationServiceApplication.class
+com/municipal/notificationservice/security/JwtAuthenticationFilter.class
+com/municipal/notificationservice/integration/FeignAuthConfig.class
+com/municipal/notificationservice/integration/FeignAuthConfig$1.class
+com/municipal/notificationservice/security/SecurityConfig.class
+com/municipal/notificationservice/messaging/NotificationListener.class
+com/municipal/notificationservice/integration/UserClient.class

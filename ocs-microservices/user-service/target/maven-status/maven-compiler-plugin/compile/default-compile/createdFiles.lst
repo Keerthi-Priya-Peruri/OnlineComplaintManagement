@@ -1,0 +1,9 @@
+com/municipal/userservice/security/JwtService.class
+com/municipal/userservice/repository/UserRepository.class
+com/municipal/userservice/web/UserController.class
+com/municipal/userservice/service/UserService.class
+com/municipal/userservice/model/User.class
+com/municipal/userservice/model/Role.class
+com/municipal/userservice/UserServiceApplication.class
+com/municipal/userservice/security/SecurityConfig.class
+com/municipal/userservice/web/AuthController.class
